@@ -20,4 +20,4 @@ Reference repos for design and starting code:
 - https://github.com/Noob397-038/Inventory-Planner
 - https://github.com/Noob397-038/Freight-Planner
 
-Nothing is merged into `main` without Siam's go-ahead.
+Nothing is merged into `main` without Siam's go-ahead. `SCM-Toolkit` is public in Phase 1, so no secrets or real data go in it.

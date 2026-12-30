@@ -66,7 +66,8 @@ Other public repos (for context, not part of the app): the portfolio site, profi
 - **Two repos (Siam's idea, 30 Dec 2026):**
   1. Planning repo (the mastermind's record): handover file, task board in markdown, decision log, feedback log, test results. Private is fine. The planning chat reads and updates it so details survive between chats. It is the single source of truth; do not keep a second copy of the plan elsewhere.
   2. Code repo (the app): what Antigravity builds. A third chat can clone it, run the tests, and fix Antigravity's mistakes on a branch. Nothing is pushed to `main` without Siam's go-ahead.
-  Both repos are private. Working names: `SCM-Toolkit-Planning` and `SCM-Toolkit` (rename when the app name is chosen; GitHub redirects the old name). The two existing planner repos stay public and MIT.
+  Working names: `SCM-Toolkit-Planning` (private) and `SCM-Toolkit` (**public during Phase 1**, Siam's choice on 30 Dec 2026, so the free GitHub Pages preview works and he can see the pages while building). Rename when the app name is chosen; GitHub redirects the old name. The two existing planner repos stay public and MIT.
+  Because the code repo is public: never commit secrets, keys, real client data or personal data; use sample data only; keep the planning files in the private planning repo. With no licence file, others can read the code but have no right to reuse it; decide the licence deliberately in Task 1. Revisit public or private before Phase 2. Set GitHub Pages to deploy from the `dev` branch during Phase 1 so Antigravity's work can be previewed, and move it to `main` when there are real testers.
 - **Scope of Phase 1 (the long phase):** build all the tools and the shell with no accounts, no server and no online storage. Hosting, online accounts and databases are Phase 2. They are deliberately out of scope now. Siam will raise them himself when Phase 1 is done. Do not plan or propose them before then.
 - **One design rule that keeps Phase 2 easy:** all saving and loading goes through one small storage module (device storage for now), so where data lives can change later without touching the tools.
 - Lean for the architecture (the mastermind decides in Task 1): plain ES modules, no framework, a small shared shell plus a tool registry file; add a build tool only if it is clearly needed. Weak free-tier models handle plain JavaScript far better than a heavy framework.
@@ -137,7 +138,7 @@ Quota note: Google's plans page groups the free plan with Google AI Plus, on a w
 
 ## 9. Open questions for Siam
 1. App name. Until it is chosen the repos are `SCM-Toolkit-Planning` and `SCM-Toolkit`.
-2. Licence for the new code repo (it is private for now).
+2. Licence for the new code repo (it is public during Phase 1; with no licence file it is all rights reserved).
 3. Languages: English only, or English plus Bangla labels?
 4. Exact start date, and weekly hours available.
 

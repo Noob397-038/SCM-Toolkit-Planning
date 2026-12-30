@@ -7,6 +7,7 @@ Newest at the bottom. Format: date, decision, reason.
 - 2026-12-30: Web app first (installable), then Windows and Android wrappers around the same code. Reason: one codebase, testers can open a link on day one.
 - 2026-12-30: Launcher home page: a card per tool, grouped by area. Reason: one registry file per tool keeps tools independent.
 - 2026-12-30: Phase 1 has no accounts, no server and no online storage. All saving goes through one storage module. Reason: keeps the build simple and leaves room to change later.
-- 2026-12-30: Two private repos: `SCM-Toolkit-Planning` and `SCM-Toolkit`. Branches in the code repo: `main` (approved only), `dev` (Antigravity), `fix/...` (testing chat). Reason: no copy-and-merge between repos.
+- 2026-12-30: Two repos: `SCM-Toolkit-Planning` (private) and `SCM-Toolkit` (public during Phase 1, so GitHub Pages preview is free; revisit before Phase 2). Branches in the code repo: `main` (approved only), `dev` (Antigravity), `fix/...` (testing chat). Reason: no copy-and-merge between repos.
 - 2026-12-30: Design and starting code follow Inventory-Planner and Freight-Planner. Port with identical results first, then extend. Reason: tested code and a consistent look.
 - 2026-12-30: Describe the tools as designed by Siam and built with AI assistance. Reason: honesty.
+- 2026-12-30: Code repo stays public in Phase 1: no secrets, sample data only, no licence file until decided in Task 1. GitHub Pages deploys from `dev` for previews. Reason: free preview of the pages while building.
