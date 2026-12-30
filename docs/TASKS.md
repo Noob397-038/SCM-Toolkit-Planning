@@ -11,7 +11,7 @@ Last updated: 30 Dec 2026 (repos prepared, no build task started)
 - [~] Task 2: Set up the Antigravity workspace: code repo, rules file, test command, folder layout, branches (`main`, `dev`, `fix/...`).
   - [x] 2.1 Code repo SCM-Toolkit prepared on 30 Dec 2026: README, `AGENTS.md` rules file, `.gitignore`, placeholder page, branches `main` and `dev`.
   - [x] 2.2 Siam protected `main` and set Pages to deploy from `dev` (30 Dec 2026). Preview works at https://noob397-038.github.io/SCM-Toolkit/
-  - [ ] 2.3 Open SCM-Toolkit in Antigravity on `dev`, make sure it reads `AGENTS.md`, run a first small test task.
+  - [x] 2.3 Antigravity opened on `F:\SCM Toolkit`, branch `dev`. Read-only check passed on 30 Dec 2026 (Gemini Hydrogen Medium, Fast mode, Request Review): it listed the 5 files and all 15 rules of `AGENTS.md`.
   - [ ] 2.4 Folder layout and test command (after Task 1 settles the architecture).
 - [ ] Task 3: App shell: launcher home page with a card per tool, design system from the planners, tool registry, single storage module.
 - [ ] Task 4: Port Inventory-Planner and Freight-Planner into the shell with identical results (their 36 tests still pass).
