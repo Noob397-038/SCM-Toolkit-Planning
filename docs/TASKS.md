@@ -10,7 +10,7 @@ Last updated: 30 Dec 2026 (repos prepared, no build task started)
   - [x] 1.2 Architecture approved by Siam on 30 Dec 2026 (see docs/ARCHITECTURE.md).
 - [~] Task 2: Set up the Antigravity workspace: code repo, rules file, test command, folder layout, branches (`main`, `dev`, `fix/...`).
   - [x] 2.1 Code repo SCM-Toolkit prepared on 30 Dec 2026: README, `AGENTS.md` rules file, `.gitignore`, placeholder page, branches `main` and `dev`.
-  - [ ] 2.2 Siam: protect `main`, set GitHub Pages to deploy from `dev`.
+  - [x] 2.2 Siam protected `main` and set Pages to deploy from `dev` (30 Dec 2026). Preview works at https://noob397-038.github.io/SCM-Toolkit/
   - [ ] 2.3 Open SCM-Toolkit in Antigravity on `dev`, make sure it reads `AGENTS.md`, run a first small test task.
   - [ ] 2.4 Folder layout and test command (after Task 1 settles the architecture).
 - [ ] Task 3: App shell: launcher home page with a card per tool, design system from the planners, tool registry, single storage module.
