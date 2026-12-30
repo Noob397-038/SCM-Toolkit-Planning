@@ -7,6 +7,7 @@ Planning and tracking for **SCM-Toolkit**, a supply chain toolkit that grows fro
 |---|---|
 | `HANDOVER.md` | Start here. Vision, decisions, working rules, the 6-month pathway, risks. |
 | `docs/TASKS.md` | The task board: what is done, in progress, next. Update after every step. |
+| `docs/ARCHITECTURE.md` | The approved architecture and folder layout. |
 | `docs/DECISIONS.md` | Dated log of decisions and why. |
 | `docs/FEEDBACK.md` | Tester feedback, sorted and ranked. |
 | `docs/CORRECTIONS.md` | Mistakes found in the build and how they were fixed (kept by the testing chat). |

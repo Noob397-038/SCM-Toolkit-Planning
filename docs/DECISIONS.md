@@ -15,3 +15,4 @@ Newest at the bottom. Format: date, decision, reason.
 - 2026-12-30: No licence file for now (all rights reserved). Revisit before the end of Phase 1.
 - 2026-12-30: English only in Phase 1. Tool text is kept in one place per tool so Bangla can be added later.
 - 2026-12-30: No fixed weekly hours. Siam works when free. The plan is task-based; the month labels are a guide, not deadlines. The second planning chat (in the Claude project) was dropped; this chat is the mastermind.
+- 2026-12-30: Architecture approved (launcher + one folder per tool + shared core: registry, storage, steps, design). Details in docs/ARCHITECTURE.md.

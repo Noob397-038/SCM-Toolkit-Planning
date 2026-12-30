@@ -5,9 +5,9 @@ Status key: [ ] to do, [~] in progress, [x] done. One subtask at a time. Finish 
 Last updated: 30 Dec 2026 (repos prepared, no build task started)
 
 ## Month 1 (Jan 2027): foundation and own testing
-- [~] Task 1: Decide architecture. Web app (installable), launcher home page, plain JavaScript modules, tool registry, storage module. Confirm app name, licence.
+- [x] Task 1: Decide architecture. Web app (installable), launcher home page, plain JavaScript modules, tool registry, storage module. Confirm app name, licence.
   - [x] 1.1 App name, licence, language, hours decided (see DECISIONS.md).
-  - [ ] 1.2 Architecture proposal approved by Siam.
+  - [x] 1.2 Architecture approved by Siam on 30 Dec 2026 (see docs/ARCHITECTURE.md).
 - [~] Task 2: Set up the Antigravity workspace: code repo, rules file, test command, folder layout, branches (`main`, `dev`, `fix/...`).
   - [x] 2.1 Code repo SCM-Toolkit prepared on 30 Dec 2026: README, `AGENTS.md` rules file, `.gitignore`, placeholder page, branches `main` and `dev`.
   - [ ] 2.2 Siam: protect `main`, set GitHub Pages to deploy from `dev`.
