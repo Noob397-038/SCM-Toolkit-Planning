@@ -2,7 +2,7 @@
 
 Status key: [ ] to do, [~] in progress, [x] done. One subtask at a time. Finish a task before starting the next. Subtasks are added when a month starts.
 
-Last updated: 31 Dec 2026 (Tasks 1, 2, 3, 5 done; Task 4 porting next)
+Last updated: 1 Jan 2027 (Tasks 1 to 5 done; Task 6 next)
 
 ## Month 1 (Jan 2027): foundation and own testing
 - [x] Task 1: Decide architecture. Web app (installable), launcher home page, plain JavaScript modules, tool registry, storage module. Confirm app name, licence.
@@ -14,7 +14,9 @@ Last updated: 31 Dec 2026 (Tasks 1, 2, 3, 5 done; Task 4 porting next)
   - [x] 2.3 Antigravity opened on `F:\SCM Toolkit`, branch `dev`. Read-only check passed on 30 Dec 2026 (Gemini Hydrogen Medium, Fast mode, Request Review): it listed the 5 files and all 15 rules of `AGENTS.md`.
   - [x] 2.4 Folder skeleton and test command done (31 Dec 2026). `npm test` fixed to `node --test tests/*.test.js` (the directory form failed on Node 22).
 - [x] Task 3: App shell done and pushed to `dev` (31 Dec 2026): CSS tokens/base/components, registry `js/core/tools.js`, single storage module, launcher page. Reviewed by Claude: 55 tests pass on Node 22.
-- [~] Task 4 (restarts on Claude, spec in `docs/TASK-4-SPEC.md`): Port Inventory-Planner and Freight-Planner into the shell with identical results (their 36 tests still pass).
+- [x] Task 4 (done 1 Jan 2027): both planners ported into the shell with identical results. Built by Claude on the second account, reviewed and pushed to `main` by Claude (commits `cbae34b` to `e0bd43a`, plus fix `280e806`). 97 tests pass (55 before, 18 + 18 ported, identity and working-panel tests). Both `calc.js` and `charts.js` are byte-identical to the references; the ported tests differ only in the import path. Both tools are Beta on the launcher with a "Show the working" panel.
+  - [ ] 4.1 Siam checks the live pages (launcher, both planners, phone and desktop). Then delete `reference/` and `tests/port-identity.test.js` in one commit.
+  - [ ] 4.2 Small follow-ups (do inside later tasks): money values in the working panel have no currency symbol; launcher and EOQ pages have no favicon (browser asks for /favicon.ico, 404); CSV downloads have no UTF-8 BOM (the ported planners do); ported planners still use innerHTML with the esc helper and their own CSV/hash code (harden and move to the shared modules later).
 - [x] Task 5 (done early, 31 Dec 2026): shared steps panel `js/core/steps.js`, plus `csv.js`, `url-state.js` and a first live tool, the EOQ Calculator (`tools/eoq`). Later: add the working panel to the ported planners.
 - [ ] Task 6: Add 2 or 3 new tools: demand forecasting, landed cost, supplier scorecard.
 - [ ] Task 7: First Windows build. Siam tests it for 2 weeks and keeps a bug list.
