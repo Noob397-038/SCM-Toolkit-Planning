@@ -24,3 +24,4 @@ Newest at the bottom. Format: date, decision, reason.
 - 2026-12-31: Antigravity free quota ran out (reset more than 6 days away). Build moves to Claude on a second free account with GitHub connected. Antigravity may return later; the same `AGENTS.md` applies.
 - 2026-12-31: No branch workflow while Claude builds. Work directly on `main`, one commit per finished subtask, tests pass before every push. `dev` is retired. Siam removes "require a pull request" from the `main` rule (keeps no force-push and no deletion) and sets Pages to deploy from `main`. Reason: the branch and pull request steps only slowed a single builder down.
 - 2026-12-31: Antigravity's unfinished, unpushed Task 4 work is ignored. Task 4 restarts from the `reference/` copies using `docs/TASK-4-SPEC.md`.
+- 2026-12-31: `main` ruleset checked and working (restrict deletions, block force pushes, no pull request needed). `main` fast-forwarded to `dev` (`70f898a`); Pages deploys from `main`.

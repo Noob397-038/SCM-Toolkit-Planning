@@ -11,15 +11,12 @@ SCM-Toolkit: a supply chain toolkit (launcher page with a card per tool), growin
 Only work with these two repos. Never read or mention his other repos.
 
 ## State on 31 Dec 2026
-- Done and on branch `dev` of SCM-Toolkit (commit `70f898a` or later): app shell (css tokens/base/components, launcher, tool registry `js/core/tools.js`, single storage module `js/core/storage.js`), shared modules `steps.js`, `csv.js`, `url-state.js`, the EOQ Calculator (`tools/eoq`), 55 passing tests, `reference/` copies of the two planners, `AGENTS.md`, `CLAUDE.md`.
-- `main` of SCM-Toolkit is still the old placeholder (commit `f0ebdc3`). `dev` is a straight descendant of it.
+- Done and on `main` of SCM-Toolkit (commit `70f898a`): app shell (css tokens/base/components, launcher, tool registry `js/core/tools.js`, single storage module `js/core/storage.js`), shared modules `steps.js`, `csv.js`, `url-state.js`, the EOQ Calculator (`tools/eoq`), 55 passing tests, `reference/` copies of the two planners, `AGENTS.md`, `CLAUDE.md`.
+- `main` and `dev` of SCM-Toolkit are both at `70f898a` (the launcher and EOQ Calculator are live on the Pages preview).
 - Antigravity left unfinished, unpushed work on Siam's computer. Ignore it. Redo Task 4 from `docs/TASK-4-SPEC.md`.
 
-## Step 0 (before any build work)
-1. Siam relaxes the GitHub rule on `main` (he does the clicks): Settings > Rules > the ruleset for `main`: remove "Require a pull request before merging"; keep block force pushes and restrict deletions.
-2. Make `main` equal `dev` with a fast-forward: `git fetch origin && git push origin origin/dev:main` (no force). If it is refused, stop and tell Siam what the error says.
-3. Siam sets Settings > Pages > Branch to `main`. Check the live preview still loads.
-4. Work on `main` from now on (small commits, tests pass before every push). `dev` is retired; Siam deletes it himself when he wants.
+## Step 0: DONE on 31 Dec 2026 (do not repeat)
+Siam removed "require a pull request" from the `main` rule (force pushes and deletions still blocked) and set Pages to deploy from `main`. Claude fast-forwarded `main` to `dev` (`70f898a`). Work on `main` from now on, small commits, tests pass before every push. `dev` is retired; Siam deletes it himself when he wants. If a push to `main` is refused, stop and tell Siam what the error says.
 
 ## Next job
 Task 4: follow `docs/TASK-4-SPEC.md` completely (F0 to F9). Then update `docs/TASKS.md` and `docs/DECISIONS.md`. After that, Siam reviews; then delete `reference/` and the identity test. Later tasks are on the board (Task 6: demand forecasting, landed cost, supplier scorecard; and so on).
