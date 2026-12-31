@@ -14,7 +14,7 @@ Last updated: 31 Dec 2026 (Tasks 1, 2, 3, 5 done; Task 4 porting next)
   - [x] 2.3 Antigravity opened on `F:\SCM Toolkit`, branch `dev`. Read-only check passed on 30 Dec 2026 (Gemini Hydrogen Medium, Fast mode, Request Review): it listed the 5 files and all 15 rules of `AGENTS.md`.
   - [x] 2.4 Folder skeleton and test command done (31 Dec 2026). `npm test` fixed to `node --test tests/*.test.js` (the directory form failed on Node 22).
 - [x] Task 3: App shell done and pushed to `dev` (31 Dec 2026): CSS tokens/base/components, registry `js/core/tools.js`, single storage module, launcher page. Reviewed by Claude: 55 tests pass on Node 22.
-- [~] Task 4 (in progress, next run): Port Inventory-Planner and Freight-Planner into the shell with identical results (their 36 tests still pass).
+- [~] Task 4 (restarts on Claude, spec in `docs/TASK-4-SPEC.md`): Port Inventory-Planner and Freight-Planner into the shell with identical results (their 36 tests still pass).
 - [x] Task 5 (done early, 31 Dec 2026): shared steps panel `js/core/steps.js`, plus `csv.js`, `url-state.js` and a first live tool, the EOQ Calculator (`tools/eoq`). Later: add the working panel to the ported planners.
 - [ ] Task 6: Add 2 or 3 new tools: demand forecasting, landed cost, supplier scorecard.
 - [ ] Task 7: First Windows build. Siam tests it for 2 weeks and keeps a bug list.

@@ -1,3 +1,5 @@
+> **Update, 31 Dec 2026:** the parts of this file about Antigravity, the Claude project, the planning chat and branch rules are out of date. Read `docs/START-HERE.md` first, then `docs/DECISIONS.md`.
+
 # SCM App - Total Handover and Pathway
 
 Written 30 Dec 2026 at the end of a very long chat. This file is the first file of the new project. It replaces the earlier `SCM-App-Project-Brief.md`.
