@@ -2,7 +2,7 @@
 
 Status key: [ ] to do, [~] in progress, [x] done. One subtask at a time. Finish a task before starting the next. Subtasks are added when a month starts.
 
-Last updated: 1 Jan 2027 (Tasks 1 to 5 done; Task 6 next)
+Last updated: 2 Jan 2027 (Tasks 1 to 6 done; Task 7 next)
 
 ## Month 1 (Jan 2027): foundation and own testing
 - [x] Task 1: Decide architecture. Web app (installable), launcher home page, plain JavaScript modules, tool registry, storage module. Confirm app name, licence.
@@ -18,7 +18,7 @@ Last updated: 1 Jan 2027 (Tasks 1 to 5 done; Task 6 next)
   - [ ] 4.1 Siam checks the live pages (launcher, both planners, phone and desktop). Then delete `reference/` and `tests/port-identity.test.js` in one commit.
   - [ ] 4.2 Small follow-ups (do inside later tasks): money values in the working panel have no currency symbol; launcher and EOQ pages have no favicon (browser asks for /favicon.ico, 404); CSV downloads have no UTF-8 BOM (the ported planners do); ported planners still use innerHTML with the esc helper and their own CSV/hash code (harden and move to the shared modules later).
 - [x] Task 5 (done early, 31 Dec 2026): shared steps panel `js/core/steps.js`, plus `csv.js`, `url-state.js` and a first live tool, the EOQ Calculator (`tools/eoq`). Later: add the working panel to the ported planners.
-- [ ] Task 6: Add 2 or 3 new tools: demand forecasting, landed cost, supplier scorecard.
+- [x] Task 6 (done 2 Jan 2027): three new tools built by Claude in the mastermind chat and pushed to `main` (`57a206e` to `5ed9c9f`): Landed Cost Calculator (Procurement), Supplier Scorecard (Procurement), Demand Forecasting (Planning). Shared engine `js/core/tool-page.js` and `css/tool-page.css` so later tools need only a calc, a page and a small config. 147 tests pass. Browser-checked at 1280px and 360px (no console errors, no external requests, no sideways scroll, link restore, error states).
 - [ ] Task 7: First Windows build. Siam tests it for 2 weeks and keeps a bug list.
 
 ## Month 2 (Feb): first real users
